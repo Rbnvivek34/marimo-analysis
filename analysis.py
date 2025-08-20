@@ -1,5 +1,5 @@
 # Interactive Data Analysis with Marimo
-# Author: Vivek R B
+# Author: Vivek
 # Email: 22f2001699@ds.study.iitm.ac.in
 
 import marimo as mo
